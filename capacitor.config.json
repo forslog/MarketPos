@@ -1,0 +1,8 @@
+{
+  "appId": "com.connacri.posmodule",
+  "appName": "MARKETPOS",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
